@@ -9,6 +9,7 @@ Use this reference to identify device types when adding products to quotations.
 | S10500, S7500, S5800, S5500, S5130, S5120, S3100 | Switch (交换机) | Standard |
 | MSR2600, MSR3600, MSR5600, UR7500, ER2200 | Router (路由器) | Standard |
 | NX600 | Firewall (防火墙) | Standard |
+| R4900 G7 (UniServer rack server; see `r4900_g7.md`) | Server (服务器) | Standard |
 | LSQM1WCMX20, LSUM1WCMX20RT, LSQM1WCMX40, LSUM1WCMX40RT, LSQM1WBCZ720X, LSUM1WBCZ720XRT, WBC580-G2-BASE, MSG360 (wireless AC models) | Wireless AC | Standard |
 | WA6520-E, WA6520H-E, WA6530-E, WA6520X-E, WA7600, WA7200, WA6500A, WA6300A | Wireless AP | Parts |
 | SFP-GE-SX-MM850-D, SFP+, QSFP-40G-SR4-MM850, QSFP-40G-CSR4-MM850, QSFP-40G-LR4-PSM1310, QSFP-40G-BIDI-SR-MM850, QSFP-40G-LR4-WDM1300 | Optical Module (光模块) | Parts |
@@ -78,6 +79,12 @@ Use this reference to identify device types when adding products to quotations.
   - QSFPDD-400G-SR4-MM850(Multi-Mode,50m,1-to-2 split supported)
   - QSFPDD-400G-FR4-WDM1300(Single-Mode,2km)
   - QSFPDD-400G-SR8-MM850(Single-Mode,100m)
+- **OSFP (400G)**:
+  - UN-OSFP-RHS-400G-VR4-MM850(Multi-Mode)
+  - UN-OSFP-RHS-400G-DR4-SM1310(Single-Mode,500m)
+- **OSFP (800G)**:
+  - OSFP-RHS-800G-2VR4-MM850-DMPO(Multi-Mode)
+  - OSFP-RHS-800G-2DR4-SM1310-DMPO(Single-Mode,500m)
 
 ### Base-T SFP Modules (Parts config)
 - **SFP-GE-T-D** SFP GE Copper Interface Transceiver Module (100m,RJ45)
@@ -101,9 +108,12 @@ Use this reference to identify device types when adding products to quotations.
   - QSFP-100G-D-CAB-1M:	100G QSFP28 to 100G QSFP28 1m Passive Cable 
   - QSFP-100G-D-CAB-3M:	100G QSFP28 to 100G QSFP28 3m Passive Cable 
   - QSFP-100G-D-AOC-7M:	100G QSFP28 to 100G QSFP28 7m Active Optical Cable 
-  - QSFP-100G-D-AOC-10M:	100G QSFP28 to 100G QSFP28 10m Active Optical Cable 
-  - QSFP-100G-D-AOC-20M:	100G QSFP28 to 100G QSFP28 20m Active Optical Cable 
+  - QSFP-100G-D-AOC-10M: 100G QSFP28 to 100G QSFP28 10m Active Optical Cable 
+  - QSFP-100G-D-AOC-20M: 100G QSFP28 to 100G QSFP28 20m Active Optical Cable 
   - QSFP-100G-D-CAB-5M:	100G QSFP28 to 100G QSFP28 5m Passive Cable 
+  - QSFP-100G-4SFP-25G-CAB-1M: 100G QSFP28 to 4x25G SFP28 1m Passive Cable
+  - QSFP-100G-4SFP-25G-CAB-3M: 100G QSFP28 to 4x25G SFP28 3m Passive Cable
+  - QSFP-100G-4SFP-25G-CAB-5M: 100G QSFP28 to 4x25G SFP28 5m Passive Cable
 - **QSFP56 (200G)**:
   - QSFP56-200G-D-AOC-5M:	200G QSFP56 to 200G QSFP56 5m Active Optical Cable 
   - QSFP56-200G-D-AOC-10M:	200G QSFP56 to 200G QSFP56 10m Active Optical Cable 
@@ -120,6 +130,29 @@ Use this reference to identify device types when adding products to quotations.
   - QSFP112-400G-D-AOC-20m:	400G QSFP112 to 400G QSFP112 20m Single-Mode Active Optical Fiber Cable   
   - QSFP112-400G-D-AOC-30m:	400G QSFP112 to 400G QSFP112 30m Single-Mode Active Optical Fiber Cable  
   - QSFP112-400G-D-AOC-50m:	400G QSFP112 to 400G QSFP112 50m Single-Mode Active Optical Fiber Cable
+- **QSFPDD (400G)**:
+  - QSFPDD-400G-2QSFP56-200G-AOC-10m:  400G QSFPDD to 2x200G QSFP56 10m Active Optical Cable
+  - QSFPDD-400G-2QSFP56-200G-AOC-20m:  400G QSFPDD to 2x200G QSFP56 20m Active Optical Cable
+  - QSFPDD-400G-2QSFP56-200G-AOC-30m:  400G QSFPDD to 2x200G QSFP56 30m Active Optical Cable
+  - QSFPDD-400G-2QSFP56-200G-AOC-50m:  400G QSFPDD to 2x200G QSFP56 50m Active Optical Cable
+  - QSFPDD-400G-2QSFP56-200G-AOC-5m: 400G QSFPDD to 2x200G QSFP56 5m Active Optical Cable
+  - QSFPDD-400G-2QSFP56-200G-AOC-7m: 400G QSFPDD to 2x200G QSFP56 7m Active Optical Cable
+  - QSFPDD-400G-4QSFP56-100G-AOC-10m:  400G QSFPDD to 4x100G QSFP56 10m Active Optical Cable 
+  - QSFPDD-400G-4QSFP56-100G-AOC-5m: 400G QSFPDD to 4x100G QSFP56 5m Active Optical Cable
+  - QSFPDD-400G-D-AOC-10m: 400G QSFPDD to 400G QSFPDD 10m Multimode Active Optical Cable
+  - QSFPDD-400G-D-AOC-20m: 400G QSFPDD to 400G QSFPDD 20m Multimode Active Optical Cable
+  - QSFPDD-400G-D-AOC-30m: 400G QSFPDD to 400G QSFPDD 30m Multimode Active Optical Cable
+  - QSFPDD-400G-D-AOC-50m: 400G QSFPDD to 400G QSFPDD 50m Multimode Active Optical Cable
+  - QSFPDD-400G-D-AOC-5m:  400G QSFPDD to 400G QSFPDD 5m Multimode Active Optical Cable
+  - QSFPDD-400G-D-AOC-7m:  400G QSFPDD to 400G QSFPDD 7m Multimode Active Optical Cable
+  - QSFPDD-400G-D-CAB-2M:  400G QSFPDD to 400G QSFPDD 2m Passive Cable
+  - QSFPDD-400G-DR4-SM1310:  400G QSFPDD Single-Mode Optical Transceiver Module(1310nm,500m,DR4,MPO12/APC,1-to-4 Breakout Supported)
+  - QSFPDD-400G-FR4-WDM1300: 400G QSFPDD Single-Mode Optical Transceiver Module(1300nm,2km,FR4,LC)
+  - QSFPDD-400G-LR4-WDM1300-DC:  400G QSFP-DD Single-Mode Optical Transceiver Module(for Data Center Only)(1300nm,10km,LR4,LC)
+  - QSFPDD-400G-LR8-WDM1300: 400G QSFP-DD Single-Mode Optical Transceiver Module (1300nm,10km,LR8,LC)
+  - QSFPDD-400G-SR4-MM850: 400G QSFPDD Optical Transceiver Module (850nm, 50m OM4, SR4, MPO12/APC, 1-to-2 Breakout Supported)
+  - QSFPDD-400G-SR8-MM850: 400G QSFPDD Multimode Optical Transceiver Module(850nm,100m OM4,70m OM3,SR8,MPO16/APC,1-to-2 Breakout Supported)
+  - QSFPDD-400G-ZR-A:  400G QSFP-DD Single-Mode Coherent Optical Transceiver Module (120km,Tunable,ZR,LC)
 
 ### Fibers (Parts config)
 - OP-SC/PC-SC/PC-5-S:  Fiber Connector-SC/PC-SC/PC-3mm-5m, Single Mode
