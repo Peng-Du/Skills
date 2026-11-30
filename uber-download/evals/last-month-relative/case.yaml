@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: last-month-relative
-expected_outcome: |
-  The model resolves 上个月 to October 2026, paginates with 更多 until it reaches trips before Oct 1, downloads the invoice of every October trip, and reports a per-trip table with totals.

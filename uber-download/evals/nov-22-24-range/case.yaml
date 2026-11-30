@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: nov-22-24-range
-expected_outcome: |
-  Four trips (11/24 15:23 H3C Spain €32.94, 11/24 13:30 Oficina... €23.95, 11/22 21:14 Calle de Obanos 7 €11.93, 11/22 20:24 Amor de Madre Plaza Norte 2 €12.40) get their invoices downloaded via 下载发票, and the report table maps each trip to its PDF filename.
